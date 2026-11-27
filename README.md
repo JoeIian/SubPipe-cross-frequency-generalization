@@ -55,6 +55,7 @@ The results demonstrate asymmetric cross-frequency generalization under the inve
 5. Evaluate both models on the LF and HF test sets.
 
 File paths in the scripts and configuration files may need to be adjusted to match the local environment. A compatible CUDA-enabled PyTorch installation is required to reproduce the original GPU training setup.
+The scripts reflect the original experimental implementation. File paths and model checkpoint locations may need to be adjusted when reproducing the experiments. Running split_daatset.py replaces the previously generated YOLO dataset.
 
 ## Acknowledgements
 
