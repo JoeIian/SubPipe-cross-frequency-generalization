@@ -1,0 +1,9 @@
+.venv/
+.vscode/
+__pycache__/
+*.pyc
+datasets/
+SubPipe/
+runs/
+weights/
+*.pt
